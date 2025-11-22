@@ -1,0 +1,5 @@
+{
+  "name": "Hệ thống Quản lý Hồ sơ Thi đua Khen thưởng",
+  "description": "Một ứng dụng web để quản lý, theo dõi và lưu trữ hồ sơ thi đua khen thưởng tại nhà trường, đảm bảo tuân thủ các quy định hiện hành của ngành giáo dục.",
+  "requestFramePermissions": []
+}
